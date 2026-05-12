@@ -1,0 +1,14 @@
+Industrial Sensor Support Guide
+
+Section 1: Calibration Checks
+Before starting a calibration routine, verify that the sensor head is clean and that the mounting bracket is tightened to the recommended torque. Loose mounting can introduce drift and unstable readings. If the system reports repeated calibration failures, inspect cable strain relief and confirm that the power supply remains within the documented voltage range.
+
+Section 2: Signal Quality
+Intermittent signal loss can occur when connectors are partially seated or exposed to vibration. Check all connectors, shielding, and grounding points. If noise appears only during machine startup, review whether nearby motors or switching devices are affecting the signal path.
+
+Section 3: Thermal Stability
+Temperature changes can alter sensor output during warm-up. Allow the device to reach thermal stability before recording reference measurements. For systems used near ovens, lasers, or heated tooling, compare readings before and after stabilization and document any offset.
+
+Section 4: Maintenance
+Create a regular maintenance schedule that includes lens cleaning, connector inspection, and verification of baseline measurements. Record all interventions in a maintenance log so that recurring faults can be correlated with operating conditions.
+

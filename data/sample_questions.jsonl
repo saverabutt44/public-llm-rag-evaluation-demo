@@ -1,0 +1,4 @@
+{"question": "What should be checked first if calibration repeatedly fails?", "answer": "First check whether the sensor head is clean, the mounting bracket is tightened correctly, and the power supply stays within the documented voltage range."}
+{"question": "What can cause intermittent signal loss?", "answer": "Intermittent signal loss can be caused by partially seated connectors, vibration, poor shielding, or grounding issues."}
+{"question": "Why should the device reach thermal stability before recording reference measurements?", "answer": "Temperature changes can alter sensor output during warm-up, so reference measurements should be taken only after the device reaches thermal stability."}
+
